@@ -1,0 +1,6 @@
+warning: No executable has been specified and target does not support
+determining executable automatically.  Try using the "file" command.
+0x08000c18 in ?? ()
+STM32 Successfully completed reset operation (System reset)
+C:\Windows\Temp\imeunsoo2_manual_flash.gdb:37: Error in sourced command file:
+Writing to flash memory forbidden in this context

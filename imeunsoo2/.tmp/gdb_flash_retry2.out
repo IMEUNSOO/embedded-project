@@ -1,0 +1,6 @@
+Reset_Handler () at C:/Users/юсю╨╪Ж/Desktop/boardtest/IMEUNSOO/imeunsoo2/Src\startup_stm32f103xx.S:56
+56	  ldr   r0, =_estack
+STM32 Successfully completed reset operation (System reset)
+C:\Users\??????Desktop\boardtest\IMEUNSOO\imeunsoo2\build\DebugAscii\imeunsoo2.elf: Invalid argument.
+STM32 Successfully completed reset operation (System reset)
+[Inferior 1 (Remote target) detached]

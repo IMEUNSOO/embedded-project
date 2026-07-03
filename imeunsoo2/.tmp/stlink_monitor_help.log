@@ -1,0 +1,4 @@
+[5.016] openDevice():  Target USB comms error
+[5.018] initServerContext():  
+Error in initializing ST-LINK device.
+Reason: [5.021] initServerContext():  USB communication error. Please reconnect the ST-LINK USB cable and try again.

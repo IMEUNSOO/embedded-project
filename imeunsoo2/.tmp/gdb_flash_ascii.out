@@ -1,0 +1,14 @@
+Reset_Handler () at C:/Users/ÀÓÀº¼ö/Desktop/boardtest/IMEUNSOO/imeunsoo2/Src\startup_stm32f103xx.S:56
+56	  ldr   r0, =_estack
+STM32 Successfully completed reset operation (System reset)
+Error finishing flash operation
+Loading section .isr_vector, size 0x130 lma 0x8000000
+Loading section .text, size 0xb54 lma 0x8000130
+Loading section .rodata, size 0x20 lma 0x8000c84
+Loading section .ARM, size 0x8 lma 0x8000ca4
+Loading section .init_array, size 0x8 lma 0x8000cac
+Loading section .fini_array, size 0x4 lma 0x8000cb4
+Loading section .data, size 0x4 lma 0x8000cb8
+Reset operation failure (System reset)
+Protocol error with Rcmd: 05.
+can't detach process: E31

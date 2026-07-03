@@ -1,0 +1,44 @@
+[0.000] initConfigParams():  Configuration flags start
+[0.000] initConfigParams():   semihost-console-port          61236
+[0.000] initConfigParams():   semihosting                    "disabled"
+[0.000] initConfigParams():   external-init                  false
+[0.000] initConfigParams():   pend-halt-timeout              -1
+[0.000] initConfigParams():   halt                           false
+[0.000] initConfigParams():   config-file                    ""
+[0.000] initConfigParams():   persistent                     false
+[0.000] initConfigParams():  +log-file                       ".tmp\stlink_gdb_flash_retry.log"
+[0.003] initConfigParams():  +log-level                      31
+[0.004] initConfigParams():  +port-number                    61234
+[0.004] initConfigParams():   verbose                        false
+[0.004] initConfigParams():   refresh-delay                  15
+[0.004] initConfigParams():   target-sel                     ""
+[0.004] initConfigParams():   pcm-pm-force                   false
+[0.004] initConfigParams():   incremental                    false
+[0.004] initConfigParams():  +verify                         true
+[0.004] initConfigParams():  +swd                            true
+[0.004] initConfigParams():   swo-port                       61234
+[0.004] initConfigParams():   cpu-clock                      8000000
+[0.004] initConfigParams():   swo-clock-div                  128
+[0.004] initConfigParams():  +initialize-reset               true
+[0.004] initConfigParams():   debuggers                      false
+[0.004] initConfigParams():   serial-number                  ""
+[0.004] initConfigParams():   apid                           0
+[0.004] initConfigParams():   attach                         false
+[0.004] initConfigParams():   shared                         false
+[0.004] initConfigParams():   erase-all                      false
+[0.004] initConfigParams():   memory-map                     ""
+[0.004] initConfigParams():   ext-memory-loaders             false
+[0.004] initConfigParams():   extload_init                   (null)
+[0.004] initConfigParams():   extload                        (null)
+[0.004] initConfigParams():  +stm32cubeprogrammer-path       "C:\Users\임은수\AppData\Local\stm32cube\bundles\programmer\2.22.0+st.1"
+[0.004] initConfigParams():   temp-path                      ""
+[0.004] initConfigParams():   preserve-temps                 false
+[0.004] initConfigParams():  +frequency                      100
+[0.004] initConfigParams():   licenses                       false
+[0.004] initConfigParams():   ignore-rest                    false
+[0.004] initConfigParams():   version                        false
+[0.004] initConfigParams():   help                           false
+[0.004] initConfigParams():  Configuration flags end
+[0.014] init():  STMicroelectronics ST-LINK GDB server. Version 7.13.0
+Copyright (c) 2026, STMicroelectronics. All rights reserved.
+[0.018] init():  Missing application STM32CubeProgrammer in "C:\Users\임은수\AppData\Local\stm32cube\bundles\programmer\2.22.0+st.1\STM32_Programmer_CLI.exe". Use -cp <path>

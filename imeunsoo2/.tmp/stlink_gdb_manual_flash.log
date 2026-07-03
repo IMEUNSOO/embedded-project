@@ -1,0 +1,346 @@
+[0.000] initConfigParams():  Configuration flags start
+[0.000] initConfigParams():   semihost-console-port          61236
+[0.000] initConfigParams():   semihosting                    "disabled"
+[0.000] initConfigParams():   external-init                  false
+[0.000] initConfigParams():   pend-halt-timeout              -1
+[0.000] initConfigParams():   halt                           false
+[0.000] initConfigParams():   config-file                    ""
+[0.000] initConfigParams():   persistent                     false
+[0.000] initConfigParams():  +log-file                       ".tmp\stlink_gdb_manual_flash.log"
+[0.003] initConfigParams():  +log-level                      15
+[0.003] initConfigParams():  +port-number                    61234
+[0.003] initConfigParams():   verbose                        false
+[0.003] initConfigParams():   refresh-delay                  15
+[0.003] initConfigParams():   target-sel                     ""
+[0.003] initConfigParams():   pcm-pm-force                   false
+[0.003] initConfigParams():   incremental                    false
+[0.003] initConfigParams():   verify                         false
+[0.003] initConfigParams():  +swd                            true
+[0.003] initConfigParams():   swo-port                       61234
+[0.003] initConfigParams():   cpu-clock                      8000000
+[0.003] initConfigParams():   swo-clock-div                  128
+[0.003] initConfigParams():  +initialize-reset               true
+[0.003] initConfigParams():   debuggers                      false
+[0.003] initConfigParams():   serial-number                  ""
+[0.003] initConfigParams():   apid                           0
+[0.003] initConfigParams():   attach                         false
+[0.003] initConfigParams():   shared                         false
+[0.003] initConfigParams():   erase-all                      false
+[0.003] initConfigParams():   memory-map                     ""
+[0.003] initConfigParams():   ext-memory-loaders             false
+[0.003] initConfigParams():   extload_init                   (null)
+[0.003] initConfigParams():   extload                        (null)
+[0.003] initConfigParams():  +stm32cubeprogrammer-path       "C:\Users\ÀÓÀº¼ö\AppData\Local\stm32cube\bundles\programmer\2.22.0+st.1\bin"
+[0.003] initConfigParams():   temp-path                      ""
+[0.003] initConfigParams():   preserve-temps                 false
+[0.003] initConfigParams():  +frequency                      100
+[0.003] initConfigParams():   licenses                       false
+[0.003] initConfigParams():   ignore-rest                    false
+[0.003] initConfigParams():   version                        false
+[0.003] initConfigParams():   help                           false
+[0.003] initConfigParams():  Configuration flags end
+[0.016] init():  STMicroelectronics ST-LINK GDB server. Version 7.13.0
+Copyright (c) 2026, STMicroelectronics. All rights reserved.
+[0.025] openDevice():  COM frequency = 100 kHz
+[0.026] openDevice():  Target connection mode: Under reset
+[0.100] readFromTarget():  Reading ROM table for AP 0 @0xe00fffd0
+[0.131] reset_hw_wtchpt_module():  Hardware watchpoint supported by the target 
+[0.155] initContext():  ST-LINK Firmware version : V2J47M34
+[0.156] initContext():  Device ID: 0x410
+[0.162] initContext():  PC: 0x8000c18
+[0.168] Device_GetStatus():  ST-LINK device status: HALT_MODE
+[0.170] initContext():  ST-LINK detects target voltage = 3.29 V
+[0.172] initContext():  ST-LINK device status: HALT_MODE
+[0.173] initServerContext():  ST-LINK device initialization OK
+[0.176] pollAndNotifyRun():  Stm32Device, pollAndNotify running...
+[0.179] updateState():  SwvSrv state change: 0 -> 1
+[0.181] WaitConnection():  Waiting for connection on port 61235...
+[0.182] WaitConnection():  Waiting for connection on port 61234...
+[5.062] WaitConnection():  Accepted connection on port 61234...
+[5.067] WaitConnection():  Waiting for connection on port 61234...
+[5.068] run():  GDB session thread running
+[5.069] handleSessionEvent():  GdbSessionManager, session started: 1
+[5.069] read():  <912> Rx: +$qSupported:multiprocess+;swbreak+;hwbreak+;qRelocInsn+;fork-events+;vfork-events+;exec-events+;vContSupported+;QThreadEvents+;QThreadOptions+;no-resumed+;memory-tagging+#e7
+[5.075] write():  <912> Tx: +
+[5.075] write():  <912> Tx: $PacketSize=4000;qXfer:memory-map:read+;qXfer:features:read+;QStartNoAckMode+;QNonStop+;qXfer:threads:read+;hwbreak+;swbreak+#f3
+[5.076] read():  <912> Rx: +$vCont?#49
+[5.091] write():  <912> Tx: +
+[5.092] write():  <912> Tx: $vCont;c;s;t#05
+[5.092] read():  <912> Rx: +$vMustReplyEmpty#3a
+[5.112] write():  <912> Tx: +
+[5.112] write():  <912> Tx: $#00
+[5.112] read():  <912> Rx: +$QStartNoAckMode#b0
+[5.127] write():  <912> Tx: +
+[5.127] write():  <912> Tx: $OK#9a
+[5.127] read():  <912> Rx: +
+[5.128] read():  <912> Rx: $Hg0#df
+[5.128] write():  <912> Tx: $#00
+[5.128] read():  <912> Rx: $qXfer:features:read:target.xml:0,1000#0c
+[5.128] write():  <912> Tx: $l<?xml version="1.0"?><!DOCTYPE target SYSTEM "gdb-target.dtd"><target><feature name="org.gnu.gdb.arm.m-profile"><reg name="r0" bitsize="32" type="uint32" regnum="0"/><reg name="r1" bitsize="32" type="uint32" regnum="1"/><reg name="r2" bitsize="32" type="uint32" regnum="2"/><reg name="r3" bitsize="32" type="uint32" regnum="3"/><reg name="r4" bitsize="32" type="uint32" regnum="4"/><reg name="r5" bitsize="32" type="uint32" regnum="5"/><reg name="r6" bitsize="32" type="uint32" regnum="6"/><reg name="r7" bitsize="32" type="uint32" regnum="7"/><reg name="r8" bitsize="32" type="uint32" regnum="8"/><reg name="r9" bitsize="32" type="uint32" regnum="9"/><reg name="r10" bitsize="32" type="uint32" regnum="10"/><reg name="r11" bitsize="32" type="uint32" regnum="11"/><reg name="r12" bitsize="32" type="uint32" regnum="12"/><reg name="sp" bitsize="32" type="data_ptr" regnum="13"/><reg name="lr" bitsize="32" type="int" regnum="14"/><reg name="pc" bitsize="32" type="code_ptr" regnum="15"/><reg name="xpsr" bitsize="32" type="int" regnum="25"/></feature><feature name="org.gnu.gdb.arm.m-system"><reg name="primask" bitsize="32" type="uint32" regnum="93"/><reg name="basepri" bitsize="32" type="uint32" regnum="94"/><reg name="faultmask" bitsize="32" type="uint32" regnum="95"/><reg name="control" bitsize="32" type="uint32" regnum="96"/><reg name="msp" bitsize="32" type="data_ptr" regnum="97"/><reg name="psp" bitsize="32" type="data_ptr" regnum="98"/></feature></target>#f8
+[5.131] read():  <912> Rx: $QNonStop:0#8c
+[5.131] write():  <912> Tx: $OK#9a
+[5.131] read():  <912> Rx: $qTStatus#49
+[5.131] write():  <912> Tx: $#00
+[5.132] read():  <912> Rx: $?#3f
+[5.132] write():  <912> Tx: $S05#b8
+[5.132] read():  <912> Rx: $qXfer:threads:read::0,1000#92
+[5.132] write():  <912> Tx: $l<?xml version="1.0"?><threads><thread id="1" core="0" name="main"></thread></threads>#f7
+[5.132] read():  <912> Rx: $qAttached#8f
+[5.132] write():  <912> Tx: $#00
+[5.132] read():  <912> Rx: $Hc-1#09
+[5.132] write():  <912> Tx: $#00
+[5.133] read():  <912> Rx: $qC#b4
+[5.133] write():  <912> Tx: $QC1#c5
+[5.133] read():  <912> Rx: $g#67
+[5.244] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[5.244] read():  <912> Rx: $qXfer:threads:read::0,1000#92
+[5.244] write():  <912> Tx: $l<?xml version="1.0"?><threads><thread id="1" core="0" name="main"></thread></threads>#f7
+[5.245] read():  <912> Rx: $qXfer:memory-map:read::0,1000#ab
+[5.246] write():  <912> Tx: $l<?xml version="1.0"?>\x0a<!DOCTYPE memory-map\x0a          PUBLIC "+//IDN gnu.org//DTD GDB Memory Map V1.0//EN"\x0a                 "http://sourceware.org/gdb/gdb-memory-map.dtd">\x0a<memory-map>\x0a<memory type="ram" start="0x0" length="0x8000000"/>\x0a<memory type="flash" start="0x8000000" length="0x20000">\x0a<property name="blocksize">0x400</property>\x0a</memory>\x0a<memory type="ram" start="0x8020000" length="0xf7fdffff"/>\x0a</memory-map>#a3
+[5.246] read():  <912> Rx: $m8000c18,4#61
+[5.246] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[5.250] write():  <912> Tx: $0d488546#d7
+[5.250] read():  <912> Rx: $m8000c18,2#5f
+[5.250] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[5.254] write():  <912> Tx: $0d48#00
+[5.255] read():  <912> Rx: $qRcmd,7265736574#37
+[5.260] STM32_SystemReset():  Enter STM32_SystemReset() function 
+[5.313] handleTargetDeviceEvent():  GDB session, device event: 0
+[5.314] initAfterReset():  Enter STM32_InitAfterReset() function 
+[5.318] STM32_ClearFaultStatus():  NVIC_DFSR_REG = 0x00000008
+[5.328] STM32_ClearFaultStatus():  NVIC_CFGFSR_REG = 0x00000000
+[5.337] write():  <912> Tx: $53544d3332205375636365737366756c6c7920636f6d706c65746564207265736574206f7065726174696f6e202853797374656d207265736574290a#b8
+[5.360] read():  <912> Rx: $X40022004,0:#7a
+[5.361] write():  <912> Tx: $OK#9a
+[5.361] read():  <912> Rx: $X40022004,4:}\x03\x01gE#ab
+[5.363] write():  <912> Tx: $OK#9a
+[5.364] read():  <912> Rx: $g#67
+[5.475] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[5.476] read():  <912> Rx: $m8000c18,4#61
+[5.476] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[5.482] write():  <912> Tx: $0d488546#d7
+[5.482] read():  <912> Rx: $m8000c18,2#5f
+[5.482] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[5.486] write():  <912> Tx: $0d48#00
+[5.487] read():  <912> Rx: $X40022004,4:\xff\xff\xff\xff#6e
+[5.492] write():  <912> Tx: $OK#9a
+[5.492] read():  <912> Rx: $g#67
+[5.605] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[5.605] read():  <912> Rx: $m8000c18,4#61
+[5.605] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[5.611] write():  <912> Tx: $0d488546#d7
+[5.611] read():  <912> Rx: $m8000c18,2#5f
+[5.611] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[5.615] write():  <912> Tx: $0d48#00
+[5.616] read():  <912> Rx: $X4002200c,4:4\x00\x00\x00#e1
+[5.620] write():  <912> Tx: $OK#9a
+[5.621] read():  <912> Rx: $g#67
+[5.731] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[5.732] read():  <912> Rx: $m8000c18,4#61
+[5.732] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[5.738] write():  <912> Tx: $0d488546#d7
+[5.738] read():  <912> Rx: $m8000c18,2#5f
+[5.738] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[5.742] write():  <912> Tx: $0d48#00
+[5.742] read():  <912> Rx: $X40022010,4:\x02\x00\x00\x00#7d
+[5.749] write():  <912> Tx: $OK#9a
+[5.749] read():  <912> Rx: $g#67
+[5.859] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[5.860] read():  <912> Rx: $m8000c18,4#61
+[5.860] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[5.866] write():  <912> Tx: $0d488546#d7
+[5.867] read():  <912> Rx: $m8000c18,2#5f
+[5.867] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[5.871] write():  <912> Tx: $0d48#00
+[5.872] read():  <912> Rx: $X40022014,4:\x00\x00\x00\x08#87
+[5.876] write():  <912> Tx: $OK#9a
+[5.877] read():  <912> Rx: $g#67
+[5.990] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[5.990] read():  <912> Rx: $m8000c18,4#61
+[5.991] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[5.996] write():  <912> Tx: $0d488546#d7
+[5.996] read():  <912> Rx: $m8000c18,2#5f
+[5.996] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[5.999] write():  <912> Tx: $0d48#00
+[6.000] read():  <912> Rx: $X40022010,4:B\x00\x00\x00#bd
+[6.004] write():  <912> Tx: $OK#9a
+[6.005] read():  <912> Rx: $g#67
+[6.115] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[6.115] read():  <912> Rx: $m8000c18,4#61
+[6.115] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[6.121] write():  <912> Tx: $0d488546#d7
+[6.121] read():  <912> Rx: $m8000c18,2#5f
+[6.121] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[6.125] write():  <912> Tx: $0d48#00
+[6.131] read():  <912> Rx: $m4002200c,4#88
+[6.131] handlePacket():  Reading 0x4 bytes of memory from addr 0x4002200c 
+[6.135] write():  <912> Tx: $20000000#82
+[6.136] read():  <912> Rx: $X4002200c,4:4\x00\x00\x00#e1
+[6.139] write():  <912> Tx: $OK#9a
+[6.139] read():  <912> Rx: $g#67
+[6.250] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[6.250] read():  <912> Rx: $m8000c18,4#61
+[6.250] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[6.256] write():  <912> Tx: $0d488546#d7
+[6.257] read():  <912> Rx: $m8000c18,2#5f
+[6.257] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[6.261] write():  <912> Tx: $0d48#00
+[6.262] read():  <912> Rx: $X40022010,4:\x02\x00\x00\x00#7d
+[6.268] write():  <912> Tx: $OK#9a
+[6.269] read():  <912> Rx: $g#67
+[6.379] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[6.380] read():  <912> Rx: $m8000c18,4#61
+[6.380] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[6.386] write():  <912> Tx: $0d488546#d7
+[6.387] read():  <912> Rx: $m8000c18,2#5f
+[6.387] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[6.391] write():  <912> Tx: $0d48#00
+[6.392] read():  <912> Rx: $X40022014,4:\x00\x04\x00\x08#8b
+[6.398] write():  <912> Tx: $OK#9a
+[6.398] read():  <912> Rx: $g#67
+[6.509] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[6.509] read():  <912> Rx: $m8000c18,4#61
+[6.509] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[6.514] write():  <912> Tx: $0d488546#d7
+[6.514] read():  <912> Rx: $m8000c18,2#5f
+[6.515] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[6.518] write():  <912> Tx: $0d48#00
+[6.519] read():  <912> Rx: $X40022010,4:B\x00\x00\x00#bd
+[6.523] write():  <912> Tx: $OK#9a
+[6.523] read():  <912> Rx: $g#67
+[6.633] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[6.634] read():  <912> Rx: $m8000c18,4#61
+[6.634] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[6.640] write():  <912> Tx: $0d488546#d7
+[6.640] read():  <912> Rx: $m8000c18,2#5f
+[6.640] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[6.644] write():  <912> Tx: $0d48#00
+[6.645] read():  <912> Rx: $m4002200c,4#88
+[6.645] handlePacket():  Reading 0x4 bytes of memory from addr 0x4002200c 
+[6.650] write():  <912> Tx: $20000000#82
+[6.651] read():  <912> Rx: $X4002200c,4:4\x00\x00\x00#e1
+[6.655] write():  <912> Tx: $OK#9a
+[6.655] read():  <912> Rx: $g#67
+[6.766] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[6.766] read():  <912> Rx: $m8000c18,4#61
+[6.767] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[6.773] write():  <912> Tx: $0d488546#d7
+[6.773] read():  <912> Rx: $m8000c18,2#5f
+[6.773] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[6.777] write():  <912> Tx: $0d48#00
+[6.777] read():  <912> Rx: $X40022010,4:\x02\x00\x00\x00#7d
+[6.784] write():  <912> Tx: $OK#9a
+[6.784] read():  <912> Rx: $g#67
+[6.895] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[6.895] read():  <912> Rx: $m8000c18,4#61
+[6.895] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[6.901] write():  <912> Tx: $0d488546#d7
+[6.901] read():  <912> Rx: $m8000c18,2#5f
+[6.901] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[6.905] write():  <912> Tx: $0d48#00
+[6.906] read():  <912> Rx: $X40022014,4:\x00\x08\x00\x08#8f
+[6.910] write():  <912> Tx: $OK#9a
+[6.910] read():  <912> Rx: $g#67
+[7.025] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[7.025] read():  <912> Rx: $m8000c18,4#61
+[7.025] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[7.029] write():  <912> Tx: $0d488546#d7
+[7.029] read():  <912> Rx: $m8000c18,2#5f
+[7.029] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[7.033] write():  <912> Tx: $0d48#00
+[7.034] read():  <912> Rx: $X40022010,4:B\x00\x00\x00#bd
+[7.038] write():  <912> Tx: $OK#9a
+[7.039] read():  <912> Rx: $g#67
+[7.149] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[7.150] read():  <912> Rx: $m8000c18,4#61
+[7.150] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[7.156] write():  <912> Tx: $0d488546#d7
+[7.156] read():  <912> Rx: $m8000c18,2#5f
+[7.156] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[7.160] write():  <912> Tx: $0d48#00
+[7.160] read():  <912> Rx: $m4002200c,4#88
+[7.160] handlePacket():  Reading 0x4 bytes of memory from addr 0x4002200c 
+[7.167] write():  <912> Tx: $20000000#82
+[7.167] read():  <912> Rx: $X4002200c,4:4\x00\x00\x00#e1
+[7.171] write():  <912> Tx: $OK#9a
+[7.171] read():  <912> Rx: $g#67
+[7.282] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[7.282] read():  <912> Rx: $m8000c18,4#61
+[7.282] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[7.288] write():  <912> Tx: $0d488546#d7
+[7.289] read():  <912> Rx: $m8000c18,2#5f
+[7.289] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[7.293] write():  <912> Tx: $0d48#00
+[7.294] read():  <912> Rx: $X40022010,4:\x02\x00\x00\x00#7d
+[7.298] write():  <912> Tx: $OK#9a
+[7.298] read():  <912> Rx: $g#67
+[7.409] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[7.409] read():  <912> Rx: $m8000c18,4#61
+[7.409] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[7.414] write():  <912> Tx: $0d488546#d7
+[7.415] read():  <912> Rx: $m8000c18,2#5f
+[7.415] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[7.418] write():  <912> Tx: $0d48#00
+[7.418] read():  <912> Rx: $X40022014,4:\x00\x0c\x00\x08#93
+[7.422] write():  <912> Tx: $OK#9a
+[7.422] read():  <912> Rx: $g#67
+[7.533] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[7.533] read():  <912> Rx: $m8000c18,4#61
+[7.533] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[7.539] write():  <912> Tx: $0d488546#d7
+[7.540] read():  <912> Rx: $m8000c18,2#5f
+[7.540] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[7.547] write():  <912> Tx: $0d48#00
+[7.548] read():  <912> Rx: $X40022010,4:B\x00\x00\x00#bd
+[7.554] write():  <912> Tx: $OK#9a
+[7.554] read():  <912> Rx: $g#67
+[7.665] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[7.665] read():  <912> Rx: $m8000c18,4#61
+[7.665] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[7.671] write():  <912> Tx: $ffffffff#30
+[7.672] read():  <912> Rx: $m8000c18,2#5f
+[7.672] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[7.675] write():  <912> Tx: $ffff#98
+[7.676] read():  <912> Rx: $m4002200c,4#88
+[7.676] handlePacket():  Reading 0x4 bytes of memory from addr 0x4002200c 
+[7.681] write():  <912> Tx: $20000000#82
+[7.682] read():  <912> Rx: $X4002200c,4:4\x00\x00\x00#e1
+[7.685] write():  <912> Tx: $OK#9a
+[7.685] read():  <912> Rx: $g#67
+[7.796] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[7.796] read():  <912> Rx: $m8000c18,4#61
+[7.796] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[7.802] write():  <912> Tx: $ffffffff#30
+[7.803] read():  <912> Rx: $m8000c18,2#5f
+[7.803] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[7.807] write():  <912> Tx: $ffff#98
+[7.809] read():  <912> Rx: $X40022010,4:\x01\x00\x00\x00#7c
+[7.814] write():  <912> Tx: $OK#9a
+[7.814] read():  <912> Rx: $g#67
+[7.925] write():  <912> Tx: $0a000000000000000700000000000000c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35f609d000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#22
+[7.926] read():  <912> Rx: $m8000c18,4#61
+[7.926] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[7.931] write():  <912> Tx: $ffffffff#30
+[7.932] read():  <912> Rx: $m8000c18,2#5f
+[7.932] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[7.935] write():  <912> Tx: $ffff#98
+[7.944] read():  <912> Rx: $vKill;a410#33
+[7.944] handlePacket():  Hidden/Unsupported v-command 'vKill', see RSP for details
+[7.944] write():  <912> Tx: $#00
+[7.944] read():  <912> Rx: $k#6b
+[7.946] run():  GDB session terminated 
+[7.949] handleSessionEvent():  GdbSessionManager, session terminated: 1
+[7.952] handleSessionEvent():  GdbSrv, last session terminated, signal dispose
+[7.953] stop():  Stopping port 61234
+[7.976] WaitConnection():  Received stop for port 61234, not accepting new connections.
+[7.977] deInit():  GdbSrv, deInit entry.
+[7.978] deInit():  GdbSessionManager, deInit entry.
+[8.008] ~GdbSession():  GDB session disposed: 1
+[8.009] deInit():  GdbSessionManager, deInit exit
+[8.010] deInit():  SwvSrv deInit entry
+[8.011] stop():  Stopping port 61235
+[8.088] WaitConnection():  Received stop for port 61235, not accepting new connections.
+[8.090] deInit():  SwvSrv deInit exit
+[8.093] deInit():  SemihostSrv deInit entry
+[8.095] deInit():  SemihostSrv deInit exit
+[8.096] closeDevice():  Stm32Device, closeDevice() entry

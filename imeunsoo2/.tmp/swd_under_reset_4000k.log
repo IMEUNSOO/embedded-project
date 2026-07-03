@@ -1,0 +1,51 @@
+[0.000] initConfigParams():  Configuration flags start
+[0.000] initConfigParams():  +semihost-console-port          61236
+[0.000] initConfigParams():   semihosting                    "disabled"
+[0.000] initConfigParams():   external-init                  false
+[0.000] initConfigParams():   pend-halt-timeout              -1
+[0.000] initConfigParams():  +halt                           true
+[0.000] initConfigParams():   config-file                    ""
+[0.000] initConfigParams():   persistent                     false
+[0.000] initConfigParams():  +log-file                       "C:\Users\임은수\Desktop\boardtest\IMEUNSOO\imeunsoo2\.tmp\swd_under_reset_4000k.log"
+[0.006] initConfigParams():  +log-level                      31
+[0.006] initConfigParams():  +port-number                    61234
+[0.006] initConfigParams():   verbose                        false
+[0.006] initConfigParams():   refresh-delay                  15
+[0.006] initConfigParams():   target-sel                     ""
+[0.006] initConfigParams():   pcm-pm-force                   false
+[0.006] initConfigParams():   incremental                    false
+[0.006] initConfigParams():   verify                         false
+[0.006] initConfigParams():  +swd                            true
+[0.006] initConfigParams():  +swo-port                       61235
+[0.006] initConfigParams():   cpu-clock                      8000000
+[0.006] initConfigParams():   swo-clock-div                  128
+[0.006] initConfigParams():  +initialize-reset               true
+[0.006] initConfigParams():   debuggers                      false
+[0.006] initConfigParams():   serial-number                  ""
+[0.006] initConfigParams():   apid                           0
+[0.006] initConfigParams():   attach                         false
+[0.006] initConfigParams():   shared                         false
+[0.006] initConfigParams():   erase-all                      false
+[0.006] initConfigParams():   memory-map                     ""
+[0.006] initConfigParams():   ext-memory-loaders             false
+[0.006] initConfigParams():   extload_init                   (null)
+[0.006] initConfigParams():   extload                        (null)
+[0.006] initConfigParams():  +stm32cubeprogrammer-path       "C:\Users\임은수\AppData\Local\stm32cube\bundles\programmer\2.22.0+st.1\bin"
+[0.006] initConfigParams():   temp-path                      ""
+[0.006] initConfigParams():   preserve-temps                 false
+[0.006] initConfigParams():  +frequency                      4000
+[0.006] initConfigParams():   licenses                       false
+[0.006] initConfigParams():   ignore-rest                    false
+[0.006] initConfigParams():   version                        false
+[0.006] initConfigParams():   help                           false
+[0.006] initConfigParams():  Configuration flags end
+[0.024] init():  STMicroelectronics ST-LINK GDB server. Version 7.13.0
+Copyright (c) 2026, STMicroelectronics. All rights reserved.
+[0.036] openDevice():  COM frequency = 4000 kHz
+[0.037] openDevice():  Target connection mode: Under reset
+[0.041] openDevice():  Target connection failed under reset => Switch to Default with a Reset pulse
+[0.082] openDevice():  Target connection failed
+[0.083] openDevice():  Target no device found
+[0.084] initServerContext():  
+Error in initializing ST-LINK device.
+Reason: [0.085] initServerContext():  No device found on target.

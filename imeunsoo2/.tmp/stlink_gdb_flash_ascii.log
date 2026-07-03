@@ -1,0 +1,177 @@
+[0.000] initConfigParams():  Configuration flags start
+[0.000] initConfigParams():   semihost-console-port          61236
+[0.002] initConfigParams():   semihosting                    "disabled"
+[0.002] initConfigParams():   external-init                  false
+[0.003] initConfigParams():   pend-halt-timeout              -1
+[0.003] initConfigParams():   halt                           false
+[0.003] initConfigParams():   config-file                    ""
+[0.003] initConfigParams():   persistent                     false
+[0.003] initConfigParams():  +log-file                       ".tmp\stlink_gdb_flash_ascii.log"
+[0.003] initConfigParams():  +log-level                      31
+[0.003] initConfigParams():  +port-number                    61234
+[0.003] initConfigParams():   verbose                        false
+[0.003] initConfigParams():   refresh-delay                  15
+[0.003] initConfigParams():   target-sel                     ""
+[0.003] initConfigParams():   pcm-pm-force                   false
+[0.003] initConfigParams():   incremental                    false
+[0.003] initConfigParams():  +verify                         true
+[0.003] initConfigParams():  +swd                            true
+[0.003] initConfigParams():   swo-port                       61234
+[0.003] initConfigParams():   cpu-clock                      8000000
+[0.003] initConfigParams():   swo-clock-div                  128
+[0.003] initConfigParams():  +initialize-reset               true
+[0.003] initConfigParams():   debuggers                      false
+[0.003] initConfigParams():   serial-number                  ""
+[0.003] initConfigParams():   apid                           0
+[0.003] initConfigParams():   attach                         false
+[0.003] initConfigParams():   shared                         false
+[0.003] initConfigParams():   erase-all                      false
+[0.004] initConfigParams():   memory-map                     ""
+[0.004] initConfigParams():   ext-memory-loaders             false
+[0.004] initConfigParams():   extload_init                   (null)
+[0.004] initConfigParams():   extload                        (null)
+[0.004] initConfigParams():  +stm32cubeprogrammer-path       "C:\Users\임은수\AppData\Local\stm32cube\bundles\programmer\2.22.0+st.1\bin"
+[0.004] initConfigParams():   temp-path                      ""
+[0.004] initConfigParams():   preserve-temps                 false
+[0.004] initConfigParams():  +frequency                      100
+[0.004] initConfigParams():   licenses                       false
+[0.004] initConfigParams():   ignore-rest                    false
+[0.004] initConfigParams():   version                        false
+[0.004] initConfigParams():   help                           false
+[0.004] initConfigParams():  Configuration flags end
+[0.016] init():  STMicroelectronics ST-LINK GDB server. Version 7.13.0
+Copyright (c) 2026, STMicroelectronics. All rights reserved.
+[0.027] openDevice():  COM frequency = 100 kHz
+[0.028] openDevice():  Target connection mode: Under reset
+[0.108] readFromTarget():  Reading ROM table for AP 0 @0xe00fffd0
+[0.143] reset_hw_wtchpt_module():  Hardware watchpoint supported by the target 
+[0.172] initContext():  ST-LINK Firmware version : V2J47M34
+[0.173] initContext():  Device ID: 0x410
+[0.180] initContext():  PC: 0x8000c18
+[0.189] Device_GetStatus():  ST-LINK device status: HALT_MODE
+[0.192] initContext():  ST-LINK detects target voltage = 3.28 V
+[0.194] initContext():  ST-LINK device status: HALT_MODE
+[0.195] initServerContext():  ST-LINK device initialization OK
+[0.197] pollAndNotifyRun():  Stm32Device, pollAndNotify running...
+[0.198] updateState():  SwvSrv state change: 0 -> 1
+[0.199] WaitConnection():  Waiting for connection on port 61235...
+[0.201] WaitConnection():  Waiting for connection on port 61234...
+[5.122] WaitConnection():  Accepted connection on port 61234...
+[5.128] WaitConnection():  Waiting for connection on port 61234...
+[5.129] run():  GDB session thread running
+[5.131] handleSessionEvent():  GdbSessionManager, session started: 1
+[5.133] read():  <764> Rx: +$qSupported:multiprocess+;swbreak+;hwbreak+;qRelocInsn+;fork-events+;vfork-events+;exec-events+;vContSupported+;QThreadEvents+;QThreadOptions+;no-resumed+;memory-tagging+#e7
+[5.149] write():  <764> Tx: +
+[5.149] write():  <764> Tx: $PacketSize=4000;qXfer:memory-map:read+;qXfer:features:read+;QStartNoAckMode+;QNonStop+;qXfer:threads:read+;hwbreak+;swbreak+#f3
+[5.149] read():  <764> Rx: +
+[5.150] read():  <764> Rx: $vCont?#49
+[5.150] write():  <764> Tx: +
+[5.150] write():  <764> Tx: $vCont;c;s;t#05
+[5.150] read():  <764> Rx: +$vMustReplyEmpty#3a
+[5.165] write():  <764> Tx: +
+[5.165] write():  <764> Tx: $#00
+[5.166] read():  <764> Rx: +$QStartNoAckMode#b0
+[5.185] write():  <764> Tx: +
+[5.185] write():  <764> Tx: $OK#9a
+[5.187] read():  <764> Rx: +$Hg0#df
+[5.201] write():  <764> Tx: $#00
+[5.203] read():  <764> Rx: $qXfer:features:read:target.xml:0,1000#0c
+[5.204] write():  <764> Tx: $l<?xml version="1.0"?><!DOCTYPE target SYSTEM "gdb-target.dtd"><target><feature name="org.gnu.gdb.arm.m-profile"><reg name="r0" bitsize="32" type="uint32" regnum="0"/><reg name="r1" bitsize="32" type="uint32" regnum="1"/><reg name="r2" bitsize="32" type="uint32" regnum="2"/><reg name="r3" bitsize="32" type="uint32" regnum="3"/><reg name="r4" bitsize="32" type="uint32" regnum="4"/><reg name="r5" bitsize="32" type="uint32" regnum="5"/><reg name="r6" bitsize="32" type="uint32" regnum="6"/><reg name="r7" bitsize="32" type="uint32" regnum="7"/><reg name="r8" bitsize="32" type="uint32" regnum="8"/><reg name="r9" bitsize="32" type="uint32" regnum="9"/><reg name="r10" bitsize="32" type="uint32" regnum="10"/><reg name="r11" bitsize="32" type="uint32" regnum="11"/><reg name="r12" bitsize="32" type="uint32" regnum="12"/><reg name="sp" bitsize="32" type="data_ptr" regnum="13"/><reg name="lr" bitsize="32" type="int" regnum="14"/><reg name="pc" bitsize="32" type="code_ptr" regnum="15"/><reg name="xpsr" bitsize="32" type="int" regnum="25"/></feature><feature name="org.gnu.gdb.arm.m-system"><reg name="primask" bitsize="32" type="uint32" regnum="93"/><reg name="basepri" bitsize="32" type="uint32" regnum="94"/><reg name="faultmask" bitsize="32" type="uint32" regnum="95"/><reg name="control" bitsize="32" type="uint32" regnum="96"/><reg name="msp" bitsize="32" type="data_ptr" regnum="97"/><reg name="psp" bitsize="32" type="data_ptr" regnum="98"/></feature></target>#f8
+[5.207] read():  <764> Rx: $QNonStop:0#8c
+[5.208] write():  <764> Tx: $OK#9a
+[5.208] read():  <764> Rx: $qTStatus#49
+[5.208] write():  <764> Tx: $#00
+[5.208] read():  <764> Rx: $?#3f
+[5.208] write():  <764> Tx: $S05#b8
+[5.208] read():  <764> Rx: $qXfer:threads:read::0,1000#92
+[5.208] write():  <764> Tx: $l<?xml version="1.0"?><threads><thread id="1" core="0" name="main"></thread></threads>#f7
+[5.209] read():  <764> Rx: $qAttached#8f
+[5.209] write():  <764> Tx: $#00
+[5.209] read():  <764> Rx: $Hc-1#09
+[5.209] write():  <764> Tx: $#00
+[5.209] read():  <764> Rx: $qC#b4
+[5.209] write():  <764> Tx: $QC1#c5
+[5.209] read():  <764> Rx: $qOffsets#4b
+[5.209] write():  <764> Tx: $#00
+[5.209] read():  <764> Rx: $g#67
+[5.320] write():  <764> Tx: $0a000000000000000000000010e000e0c401002075fffdb7c7fefff9d04f00207be9bff6fe563f6fffff7fbfbefff35fa0dc000000500020ffffffff180c0008000000010000000000000000000000000000000000500020bcddf76e#db
+[5.321] read():  <764> Rx: $qXfer:threads:read::0,1000#92
+[5.321] write():  <764> Tx: $l<?xml version="1.0"?><threads><thread id="1" core="0" name="main"></thread></threads>#f7
+[5.322] read():  <764> Rx: $qXfer:memory-map:read::0,1000#ab
+[5.323] write():  <764> Tx: $l<?xml version="1.0"?>\x0a<!DOCTYPE memory-map\x0a          PUBLIC "+//IDN gnu.org//DTD GDB Memory Map V1.0//EN"\x0a                 "http://sourceware.org/gdb/gdb-memory-map.dtd">\x0a<memory-map>\x0a<memory type="ram" start="0x0" length="0x8000000"/>\x0a<memory type="flash" start="0x8000000" length="0x20000">\x0a<property name="blocksize">0x400</property>\x0a</memory>\x0a<memory type="ram" start="0x8020000" length="0xf7fdffff"/>\x0a</memory-map>#a3
+[5.324] read():  <764> Rx: $m8000c18,4#61
+[5.324] handlePacket():  Reading 0x4 bytes of memory from addr 0x8000c18 
+[5.327] write():  <764> Tx: $0d488546#d7
+[5.327] read():  <764> Rx: $m8000c18,2#5f
+[5.327] handlePacket():  Reading 0x2 bytes of memory from addr 0x8000c18 
+[5.331] write():  <764> Tx: $0d48#00
+[5.332] read():  <764> Rx: $qSymbol::#5b
+[5.332] write():  <764> Tx: $#00
+[5.332] read():  <764> Rx: $qRcmd,7265736574#37
+[5.334] STM32_SystemReset():  Enter STM32_SystemReset() function 
+[5.375] handleTargetDeviceEvent():  GDB session, device event: 0
+[5.377] initAfterReset():  Enter STM32_InitAfterReset() function 
+[5.381] STM32_ClearFaultStatus():  NVIC_DFSR_REG = 0x00000008
+[5.389] STM32_ClearFaultStatus():  NVIC_CFGFSR_REG = 0x00000000
+[5.398] write():  <764> Tx: $53544d3332205375636365737366756c6c7920636f6d706c65746564207265736574206f7065726174696f6e202853797374656d207265736574290a#b8
+[5.400] read():  <764> Rx: $vFlashErase:08000000,00001000#c3
+[5.400] handleFlashPacket():  FlashErase skipped (Will be performed at flash done)
+[5.400] write():  <764> Tx: $OK#9a
+[5.400] read():  <764> Rx: $vFlashWrite:8000000:\x00P\x00 \x19\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00i\x0c\x00\x08i\x0c\x00\x08\x00\x00\x00\x00i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08\x00\x00\x00\x00i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08i\x0c\x00\x08#0c
+[5.400] handleFlashPacket():  Flash write: Address= 0x8000000, Length=304
+[5.400] write():  <764> Tx: $OK#9a
+[5.402] read():  <764> Rx: $vFlashWrite:8000130:\x10\xff\x05L}\x03x3\xff\x04K\x13\xff\x04H\xff\xff\x00\xff\x01}\x03}\x03p\x10\xff\x04\x00\x00 \x00\x00\x00\x00l\x0c\x00\x08\x08\xff\x03K\x1b\xff\x03I\x03H\xff\xff\x00\xff\x08\xff\x00\x00\x00\x00\x08\x00\x00 l\x0c\x00\x08S\xffJ\xff\x00)\x08\xff\x00(\x1c\xffO\xff\xff1O\xff\xff0\x00\xff\xff\xff\xff\xff\x08\x0cm\xff\x04\xff\x00\xff\x06\xff\xff\xff\x04\xff\xff\xff\x02}\x03\x04\xffpG-\xff\xffG\x08\xff\x0fF\x04F\xffF\x00+H\xff\xffB\x16Fa\xff\xff\xff\xff\xffJ\xff\xff\xff \x03\x01\xff\x02\xff \xff\x03\xff\xff@C\xff\x0e\x0e\xff@O\xff\x16L\xff\xff\xff\xff\xff\xff\x0c\xff\x11\xff\x01\xff\x07\xff}\x03\x0cC\xff\x0eC\xffB\x09\xff\xff\x18\x01\xff\xff>\xff\xff\xff\xff\xffB@\xff\xff\xff\x0293D\x1b\x1a\xff\xff\xff\xff\x0c\xff\x103\x00\xff\x07\xff\xff\xffD\xff\x03D\xffB\x09\xff4\x19\x00\xff\xff3\xff\xff\xff\xff\xffB@\xff\xff\xff4D\x028@\xff\x01@\x00!\xff\x1b\x1d\xff\x00}\x03\xff@\xff\xff\x00C\xff\xff\xff\xff\xffB\x06\xff\x0d\xff\xff\xff\x00\x01\x00!\x08F\xff\xff\xff\xff\xff\xff\xff\xff\x00)G\xff\xffB\x02\xff\xffB\x00\xff\x04\xff\xff\x1ag\xff\x03\x02\x01 \xffF\x00-\xff\xff\xff\xff\x00N\xff\xff\x00}\x0a\x00\xff\xff\xff\xff\xff\xff\xff\x00}\x0a@\xff\xff\xff\xff\x1b\x01!7\x0c\x1f\xff\xff\xff\xff\xff\xff\xff\x07\xff\x1c\x00}\x03\x0cC\xff\x00C\x0e\xff\x0c\xff\xffB\x07\xff\xff\x18\x0c\xff\xff8\x02\xff\xffB\x00\xff\xff\xff\xffF\x1b\x1a\xff\xff\xff\xff\x07\xff\x103\x0e\xff\x00\xff\xff\xffD\xff\x03D\xffE\x07\xff4\x19\x00\xff\xff3\x02\xff\xffE\x00\xff\xff\xff\x18F\xff\xff\x0e\x04@\xff\x0c@\xff\xff\xff\xff \x06\xff@"\xff\x06\xffL\xff\x03\x0c'\xff\x06\xffO\xff\x1cI\xff\xff\xff\xff\xff@ \xff\x06\xff\x09\xff\x18\xff\x1f\xff\xff\xff;C\x00\xff\x01\xff\x08\xff\x0e\xff\x1c\x0cD\xff\x0aD\xffB\x02\xff\x01\xff\x0b\xff\x1c\xff\x04\x04\x08\xff\xff:\xff\xff\xff\xff\xffB@\xff\xff\xff\xff\xff\x02\x08dD}\x04\x1a\xff\xff\xff\xff\xff\xff\x09\xff\x13D\x03\xff\x0e\xff@\xff\x04D\xffE\x08\xff\x1c\xff\x04\x04\x03\xff\xff0\x7f\xff\xffE}]\xff\x02;dDC\xff\x08@\xff\xff\x0e\x04\xff\xff\x02\xfftECF\xffFa\xff^\xffU\xff\xff\x1ad\xff\x09\x04\x04\xff\x06\xff"\xff\x01\xff\x1eC\xff@\xff\xff\x00d\x00!N\xffC\x08O\xffQ\x0cC\xff\xffq\x0a\x0cB\xff\x0cB\xff\xff\xff\x07\xff\xff\xff\xffC\xff\x02C\xff\xff\xff\xff\xffF0F7F\x1f"\x18\x1aA\xff\x0cAa\xffqF\x15\xff\x18F)\xff\xff\xff \x03!\xff\x03\xff\xff@}\x04\xff\x03\xff\xff@;C7\x0c\xff\xff\xff\xff\x07\xff\x18\x00\x1f\xff\xff\xff\x19\x0cA\xff\x00A\x08\xff\x0e\xff\xffB\x04\xff\x02\xff:\xffq\x18\x08\xff\xff<\x01\xff\xffB\x1e\xff\x09\x1a\xff\xff\xff\xff\x08\xff\x0e\xff\x07\xff\x18\x11\xff\xffC\xff\x01C\xffB/\xff\xff\x18\x08\xff\xff1\xff\xff\xffB\xff\xff\xff\xff\x02\x013D\xff\xffGE\xff\xff\xff\xff\x02\x03n\xff\x0c\x0e\x018\xffF\xff\xff0\x1a\x01D\xff\xff\x02\x0c\xff\xff\xff\xff\x08\xff\x0e\xff\xff\xff\x03F\xff\xff\xffFj\xff\x08F\xff\xff4D\x0284\xff\xff\xff\x02\x0c3D\x1c\xff\x09\x1a\xffF\xff\xff\xff\xff\x08\xff\x0e\xff\xff\xffAF\xff\xff\x00\xffpG\x00\xffp\xff\x0fK\x0fM\xffB\xff\xff\x05\x06\x07\xff\x00}\x04\xff\x10U\xff\x04;\x014\xffG\xffB\xff\xff\x00\xff\xff\xff\x09M\x09K^\x1b\xffBO\xff\xff\x06\x06\xff\x00}\x04U\xff\x04;\x014\xffG\xffB\xff\xffp\xff\xff\x0c\x00\x08\xff\x0c\x00\x08\xff\x0c\x00\x08\xff\x0c\x00\x08pG\x00\xffpG\x00\xff\x02K\x13\xff\x02H\x00\xff\x05\xffpG\x00\x00\x00\x00\x11\x05\x00\x08\x00}\x03\x01F\x1aF\x18F\x00\xff\x14\xff8\xff\x07M\x07L,\x1b\xff\x10\x05\xff\x01<U\xff\x04=\xffG\x00,\xff\xff\xff\xff8@\x00\xff\xff\xff\xff\x0c\x00\x08\xff\x0c\x00\x08-\xff\xffC\x1bM\x06F(h\xffF\x0fF\xffF\xff\xff\xff\xff\x18K\x1ch\x1c\xff(heh\x1f-"\xffN\xffk\x1c\x025c`D\xff%p\xff\xff\xff\xff\x00 \xff\xff\xff\xff\x01}\x03\x04\xff\xff\x01\xff\xff\xff\xff\xff\xff\xff!\xff@\x1aC\x02.\xff\xff\xff!\xff\xff\x08\xff\xff\xff\xff\xff\xff!\x1aC\xff\xff\xff!\xff\xff\x06L\x1c`\xff\xff\xff\xff\xff\xffO\xff\xff0\xff\xff\x00\xff\x00\x00\x00 }\x04\x00\x00 (\x00\x00 \xff\xff\x00\xff\x00\xff\xffF\xff\xffpG\xff\xff\xff\xff\x00\xffx`\x0fKA\xff?r\x1a`\x0eK\x00"\x1a`\x0eK\x05"\x1a`\x06\xff\x00\xff\x0bK\x1bh\x03\xff\xff3\x00+\xff\xff{hZ\x1ez`\x00+\xff\xff\x06K\x00"\x1a`\x00\xff\x0c7\xffF\xff\xffpG\x00\xff\x14\xff\x00\xff\x18\xff\x00\xff\x10\xff\x00\xff\xff\xff\x00\xff\x13K\x1bh\x12JC\xff\x04\x03\x13`\x11K\x1bh\x10JC\xff\x003\x13`\x0fK\x1bh\x0eJ}\x03\xffpc\x13`\x0cK\x1bh\x0bJC\xff c\x13`\x0aK\x00"\x1a`\x0aK@\xffA2\x1a`\x07KB\xff\x08\x02\x1a`\x00\xff\xffF\xff\xffpG\x00\xff\x18\x10\x02@\x1c\x10\x02@\x00\x08\x01@\x0cD\x00@\x08D\x00@\xff\xff\xff\xff\x00\xff\x03F\xffq\x00\xff\x06K\x1bh\x03\xff\xff\x03\x00+\xff\xff\x04J\xffy\x13`\x00\xff\x0c7\xffF\xff\xffpG\x00D\x00@\x04D\x00@\xff\xff\xff\xff\x00\xffx`\x07\xff{h\x1bx\x18F\xff\xff\xff\xff{h\x013{`{h\x1bx\x00+\xff\xff\x00\xff\x05K\x1bh\x03\xff@\x03\x00+\xff\xff\x00\xff\x00\xff\x087\xffF\xff\xff\x00\xff\x00D\x00@\xff\xff\xff\xff\x00\xffx`\x00}\x03{a{h\x00+\x1f\xff0 \xff\xff\xff\xff-\xffyh\x17K\xff\xff\x01}\x03\xff\x08\x13F\xff\x00\x13D[\x00\xff\x1a\xff\xff03\xff\xff\x07\xff\x08\x02{i\x13D\x0aF\x1ap{h\x0eJ\xff\xff\x03}\x03\xff\x08{`{i\x013{a{h\x00+\xff\xff\x0a\xff{i\x01;{a\x07\xff\x08\x02{i\x13D\x1bx\x18F\xff\xff\xff\xff{i\x00+\xff\xff\x187\xffF\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\x00\xffx`{h\x1fJ\xff\xff\x03}\x03\xff\x09\xff`zh\x1cK\xff\xff\x02\x13\xff\x09O\xffzq\x01\xff\x03\xff\xff\x1a\x18J\xff\xff\x03}\x03\xff\x08\xff`\x17H\xff\xff\xff\xff\xffh\xff\xff\xff\xff. \xff\xfff\xff\xffh\x11J\xff\xff\x03}\x03\xff\x08\xff\xff03\xff\xff\x18F\xff\xff[\xff\xffh\x0bK\xff\xff\x01}\x03\xff\x08\x13F\xff\x00\x13D[\x00\xff\x1a\xff\xff03\xff\xff\x18F\xff\xffK\xff\x06H\xff\xff`\xff\x00\xff\x107\xffF\xff\xff\xffMb\x10\xff\xff\xff\xff\xff\x0c\x00\x08\xff\x0c\x00\x08\xff\xff\x00\xff\x0dK\x1bh\x0cJC\xff\x10\x03\x13`\x0bK\x1bh\x0aJ}\x03\xffp\x03\x13`\x08K\x1bh\x07JC\xff\x00\x03\x13`\x06K\x1bh\x05J}\x03\xff\x00S\x13`\x00\xff\xffF\xff\xffpG\x18\x10\x02@\x04\x10\x01@\x0c\x10\x01@\xff\xff\x00\xff\x06K\x1bh\x03\xff\x00S\x00+\x01\xff\x01}\x03\x00\xff\x00}\x03\x18F\xffF\xff\xffpG\x00\xff\x08\x10\x01@\xff\xff\x00\xff0K\x1bh/JC\xff\x01s\x13`.K\x1bh-J}\x03\xff\x0f\x03\x13`,K\x1bh+J}\x03\xff@C\x13`)K\x1bh(JC\xff\x00C\x13`'K\x00"\x1a`'K\x00"\x1a`&K\x1bh%J}\x03\xff\x07\x03\x13`}\x03K\x1bh"JC\xff\x07\x03\x13`!K\x1bh J}\x03\xffp\x03\x13`\x1fK\x1bh\x1eJ}\x03\xff\x1f\x03\x13`\x19K\x1bh\x18JC\xff\x01\x03\x13`\x01 \xff\xffg\xff\x15K\x1bh\x14JC\xff\x08\x03\x13`\x00\xff\x11K\x1bh\x03\xff\x08\x03\x00+\xff\xff\x0eK\x1bh\x0dJC\xff\x04\x03\x13`\x00\xff\x0bK\x1bh\x03\xff\x04\x03\x00+\xff\xff\x08K\x1bh\x07JC\xff\xff\x13\x13`\x00\xff\xff\xff\x00\xff\x18\x10\x02@\x00\x08\x01@\x04\x10\x02@\x04}\x04\x01@\x08}\x04\x01@\x10}\x04\x01@,}\x04\x01@4}\x04\x01@\xff\xff\x00\xff\x0eK\x1bh\x0dJ}\x03\xff\x02\x03\x13`\x0cK\x1bh\x0bJC\xff\xff\x03\x13`\x00\xff\x08K\x1bh\x03\xff\x02\x03\x00+\xff\xff\x07K\x1bh\xff\xff\xff\xff\x0b\x03\xff\xff\x18F\xffF\xff\xffpG\x00\xff\x00}\x04\x01@\x08}\x04\x01@L}\x04\x01@\xff\xff\xff\xff\x00\xff\x03F\xff\xff\xff\xff@\xff\xffB\x02\xff\x03\xff\x03\xff\xffr\x05K\xff\xff\x02\x13\xff\x1aR\x08\x13D\xff\x0a\x18F\x0c7\xffF\xff\xffpG\x01\x01\x10\x00-\xff\xffO\xff\xff\x00\xff\x01F\xff\xff\xff\xff\x00)\x02\xffO\xff\xff3\\\xff\xff\xff@\xff\xffp\xffB\x01\xff\x00}\x03U\xff\xff\xff\xff\xff\x7fa\x0f1\x00 \xffF\xffF\xff\xff\x02\xffO\xff\x00\x00O\xff\x00\x01\xff\xff\x04\x01\xffh\xff\x00~ayi\xffhA\xff\xffqya\xffh\xff\x009a\xff\xff\x04\x01\x06F\x16\xff\x08\x04A\xff\x09\x05O\xff\x00\x00O\xff\x00\x01\xff\x00A\xffTq\xff\x00\x04F\x0dF\xff\xff\x08\x02e\xff\x09\x03O\xff\x00\x00O\xff\x00\x01\x19\x01A\xff\x12q\x10\x01\x02F\x0bF\x12\xff\x08\x0aC\xff\x09\x0bO\xff\x00\x02O\xff\x00\x03O\xff\x0b\x13C\xff\x1asO\xff\x0a\x12\xffF\xffFPFYF\xff\xff\x00";`z`\xff\xff\x00}\x03\xff\xffd\xff\x02F\x0bF\x13F\x18F}\x047\xffF\xff\xff\xff\xff\xff\xff\xff\xff\x00\xff\x00}\x03{a\x00}\x03;a\x00}\x03\xff`\x00}\x03{`JK\x1bhIJC\xff\x14\x03\x13`\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xffEK\x1bhDJ}\x03\xffp\x03\x13`BK\x1bhAJC\xff\x00\x13\x13`@K\x1bh?J}\x03\xff\x0f\x03\x13`=K\x1bh<JC\xff\x02\x03\x13`;K\x1bh:J}\x03\xff\xffs\x13`\xff\xff\xff\xff\x03F\xffr\xffz\xffr\xffz{r\xff\xff\xff\xff\x03F\xffp\xffx\xffz\xffB\x04\xff\xffx\xffr\x00}\x03{`!\xff{h\x02+\x1e\xff{h\x013{`{h\x03+\x18\xff\xffx\xffz\xffB\x14\xff\xffx\xffr\xffz\x00+\x04\xff{i\xff`\x01}\x03{r\x0a\xff{z\x00+\x07\xffzi\xffh\xff\x1a\x18F\xff\xff\xff\xff\x00}\x03{r;i\x0a3;a;i\xff\xff\xff\x7f%\xff\x00}\x03;a\xff\xff\xff\xff\x03F\x1aF\x17K\x1a\xff\x16K\x1b\xff\xff\xff\x18F\xff\xff\xff\xff\x03F\x13J\x13`\x11K\x1b\xff\xff\xff\x18F\xff\xff\x08\xff\x03F\x10J\x13`\x10K\x1bh\x0fJ\xff\xff \x03\x13`\x09K\x1bh\x08J\xff\xff\xffs\x13`\x0a \xff\xff\xff\xff{i\x0a3{a\xff\xff\x18\x10\x02@\x00\x08\x01@\x04\x10\x01@\x0c\x10\x01@\xff\x01\x00 \xff\x01\x00 \xff\x01\x00 \x0c\x08\x01@\x0dH\xffF\xff\xff\xff\xff\x0cH\x0dI\x0dJ\x00}\x03\x02\xff\xffX\xffP\x043\xff\x18\xffB\xff\xff\x0aJ\x0aL\x00}\x03\x01\xff\x13`\x042\xffB\xff\xff\xff\xff'\xff\xff\xff5\xff\xff\xff\x00P\x00 \x00\x00\x00 \x04\x00\x00 \xff\x0c\x00\x08\x04\x00\x00 \xff\x01\x00 \xff\xff\x00\x00\xff\xff\x00\xff\xff\xff\x08\xff\xffFpG\xff\xff\x00\xff\xff\xff\x08\xff\xffFpG#22
+[5.403] handleFlashPacket():  Flash write: Address= 0x8000130, Length=2900
+[5.403] write():  <764> Tx: $OK#9a
+[5.403] read():  <764> Rx: $vFlashWrite:8000c84:how ever been there? \x00\x00\x00 sec\x0d\x0a\x00\x00#5d
+[5.403] handleFlashPacket():  Flash write: Address= 0x8000c84, Length=32
+[5.403] write():  <764> Tx: $OK#9a
+[5.403] read():  <764> Rx: $vFlashWrite:8000ca4:\xff\xff\xff\x7f\x01\x00\x00\x00#12
+[5.403] handleFlashPacket():  Flash write: Address= 0x8000ca4, Length=8
+[5.404] write():  <764> Tx: $OK#9a
+[5.404] read():  <764> Rx: $vFlashWrite:8000cac:\xff\x04\x00\x08U\x01\x00\x08#2d
+[5.404] handleFlashPacket():  Flash write: Address= 0x8000cac, Length=8
+[5.404] write():  <764> Tx: $OK#9a
+[5.404] read():  <764> Rx: $vFlashWrite:8000cb4:1\x01\x00\x08#de
+[5.404] handleFlashPacket():  Flash write: Address= 0x8000cb4, Length=4
+[5.404] write():  <764> Tx: $OK#9a
+[5.404] read():  <764> Rx: $vFlashWrite:8000cb8: \x00\x00 #e8
+[5.404] handleFlashPacket():  Flash write: Address= 0x8000cb8, Length=4
+[5.404] write():  <764> Tx: $OK#9a
+[5.404] read():  <764> Rx: $vFlashDone#ea
+[5.405] WriteFlashDone():  Writing to C:\Users\임은수\AppData\Local\Temp\ST-LINK_GDB_server_a14512.srec
+[5.416] closeDevice():  Stm32Device, closeDevice() entry
+[5.419] handleTargetDeviceEvent():  GDB session, device event: 6
+[5.438] pollAndNotifyRun():  Stm32Device, pollAndNotify stopped
+[5.465] closeDevice():  Stm32Device, closeDevice() exit
+[5.466] spawnCubeProgrammer():   ------ Switching to STM32CubeProgrammer ----- 
+[5.467] file_utils_spawn():  Spawning "C:\Users\임은수\AppData\Local\stm32cube\bundles\programmer\2.22.0+st.1\bin\STM32_Programmer_CLI.exe --connect port=SWD speed=fast freq=100 mode=UR reset=hwRst --download C:\Users\임은수\AppData\Local\Temp\ST-LINK_GDB_server_a14512.srec --verify --quietmode --log C:\Users\임은수\AppData\Local\Temp\STM32CubeProgrammer_a14512.log"
+[5.584] file_utils_spawn():  Return code 1
+[5.588] spawnCubeProgrammer():  Encountered Error when opening C:\Users\임은수\AppData\Local\stm32cube\bundles\programmer\2.22.0+st.1\bin\STM32_Programmer_CLI.exe
+[5.589] spawnCubeProgrammer():   ------ Switching context ----- 
+[5.590] WriteFlashDone():  Error in STM32CubeProgrammer
+[5.591] write():  <764> Tx: $E05#aa
+[5.591] read():  <764> Rx: $qRcmd,7265736574#37
+[5.592] STM32_SystemReset():  Enter STM32_SystemReset() function 
+[5.593] STM32_SystemReset():  Failed to reset target.
+[5.593] write():  <764> Tx: $O5265736574206f7065726174696f6e206661696c757265202853797374656d207265736574290a#30$E05#aa
+[5.593] read():  <764> Rx: $D#44
+[5.594] handleTargetDeviceEvent():  GDB session, device event: 4
+[5.595] handlePacket():  Error in executing 'detach' command ... 
+[5.595] write():  <764> Tx: $E31#a9
+[5.595] read():  <764> Rx: $vKill;a410#33
+[5.595] handlePacket():  Hidden/Unsupported v-command 'vKill', see RSP for details
+[5.595] write():  <764> Tx: $#00
+[5.595] read():  <764> Rx: $k#6b
+[5.596] run():  GDB session terminated 
+[5.598] handleSessionEvent():  GdbSessionManager, session terminated: 1
+[5.599] handleSessionEvent():  GdbSrv, last session terminated, signal dispose
+[5.600] stop():  Stopping port 61234
+[5.650] cleanup():  Cleanup session: 1
+[5.652] ~GdbSession():  GDB session disposed: 1
+[5.668] WaitConnection():  Received stop for port 61234, not accepting new connections.
+[5.670] deInit():  GdbSrv, deInit entry.
+[5.672] deInit():  GdbSessionManager, deInit entry.
+[5.760] deInit():  GdbSessionManager, deInit exit
+[5.761] deInit():  SwvSrv deInit entry
+[5.761] stop():  Stopping port 61235

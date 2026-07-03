@@ -1,0 +1,6 @@
+[26.891] spawnCubeProgrammer():   ------ Switching to STM32CubeProgrammer ----- 
+[26.967] spawnCubeProgrammer():  Encountered Error when opening C:\Users\юсю╨╪Ж\AppData\Local\stm32cube\bundles\programmer\2.22.0+st.1\bin\STM32_Programmer_CLI.exe
+[26.967] spawnCubeProgrammer():   ------ Switching context ----- 
+[26.967] WriteFlashDone():  Error in STM32CubeProgrammer
+[26.968] STM32_SystemReset():  Failed to reset target.
+[26.969] handlePacket():  Error in executing 'detach' command ... 
